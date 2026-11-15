@@ -19,7 +19,7 @@ Prior to my Ph.D., I worked in industry for several years as a data science spec
 
 - **November 2026:** New preprint out: [State Media at Retrieval Time: A Large-Scale Audit of Russian State-Aligned Sources in AI Chatbot Responses](https://arxiv.org/abs/2611.11727)
 - **September 2026:** Our paper *Information Discernment in Large Language Models* was accepted to [NeurIPS '26](https://neurips.cc/)
-- **May 2026:** Awarded a [Wikimedia Research Fund](https://research.wikimedia.org/) grant to study the impact of Ruwiki on Russian-language Wikipedia
+- **May 2026:** Awarded a [Wikimedia Research Fund](https://meta.wikimedia.org/wiki/Research:Copy-Cats:_Impacts_of_Competitor_Clones_on_Original_Wikipedia_Editions#Policy%2C_Ethics_and_Human_Subjects_Research%5C) grant to study the impact of Ruwiki on the Russian-language Wikipedia
 - **October 2025:** At [CSCW '25](https://cscw.acm.org/2025/), I co-organized a [workshop](https://cscw2025infodisorder.netlify.app/) and presented a [paper](https://dl.acm.org/doi/10.1145/3711107)!
 <details>
 <summary><strong>Earlier updates</strong></summary>
